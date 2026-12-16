@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jhu-icon": {
+      "type": "http",
+      "url": "https://icon.jhu.kr/mcp"
+    }
+  }
+}
