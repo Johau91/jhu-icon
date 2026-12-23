@@ -1,10 +1,10 @@
 # [jhu.icon](https://icon.jhu.kr/)
 
-[![jhu.icon 무료 SVG 아이콘 2,509종 · 2,509 free SVG icons](images/hero.png)](https://icon.jhu.kr/)
+[![jhu.icon 무료 SVG 아이콘 2,551종 · 2,551 free SVG icons](images/hero.png)](https://icon.jhu.kr/)
 
-한글과 영어로 검색하는 무료 아이콘 2,509종입니다. 선형과 채움형을 합쳐 SVG 5,018개를 제공합니다.
+한글과 영어로 검색하는 무료 아이콘 2,551종입니다. 선형과 채움형을 합쳐 SVG 5,102개를 제공합니다.
 
-Search 2,509 free icons in Korean or English. Use 5,018 SVGs in line and filled styles, or call the public API and read-only MCP server.
+Search 2,551 free icons in Korean or English. Use 5,102 SVGs in line and filled styles, or call the public API and read-only MCP server.
 
 - [아이콘 검색과 편집 · Browse icons](https://icon.jhu.kr/)
 - [전체 SVG 받기 · Download ZIP](https://icon.jhu.kr/icons.zip)
@@ -19,20 +19,26 @@ Search 2,509 free icons in Korean or English. Use 5,018 SVGs in line and filled 
 ![63개 분류별 아이콘 미리보기 · Icons by category](images/categories.png)
 
 <details>
-<summary>선형 2,509종 모두 보기 · All line icons</summary>
+<summary>선형 2,551종 모두 보기 · All line icons</summary>
 
-![선형 아이콘 전체 · All 2,509 line icons](images/all-line.png)
+![선형 아이콘 전체 · All 2,551 line icons](images/all-line.png)
 
 </details>
 
 <details>
-<summary>채움형 2,509종 모두 보기 · All filled icons</summary>
+<summary>채움형 2,551종 모두 보기 · All filled icons</summary>
 
-![채움형 아이콘 전체 · All 2,509 filled icons](images/all-filled.png)
+![채움형 아이콘 전체 · All 2,551 filled icons](images/all-filled.png)
 
 </details>
 
 ## 최근 업데이트 · What's new
+
+**2026-12-23**
+
+- 음악 아이콘 42종을 무료로 추가했어요. 악기, 스튜디오, 플레이어, 음반·공연 분류가 각각 12종이 됐어요.
+- Added 42 music icons under MIT. Instruments, studio, player, and records and shows now have 12 icons each.
+- [음악 아이콘 48종 모아보기 · See all 48 music icons](https://icon.jhu.kr/music-icons/)
 
 **2026-12-22**
 
@@ -51,8 +57,8 @@ Search 2,509 free icons in Korean or English. Use 5,018 SVGs in line and filled 
 
 | 폴더 · Folder | 내용 · Contents |
 | --- | --- |
-| [`line/`](line) | 선형 SVG 2,509개 · 2,509 line icons |
-| [`filled/`](filled) | 채움형 SVG 2,509개 · 2,509 filled icons |
+| [`line/`](line) | 선형 SVG 2,551개 · 2,551 line icons |
+| [`filled/`](filled) | 채움형 SVG 2,551개 · 2,551 filled icons |
 
 모두 24×24 크기이고 색은 `currentColor`를 따릅니다. 파일 이름은 두 폴더가 같아요. Every icon is 24×24, uses `currentColor`, and has the same file name in both folders.
 
@@ -91,6 +97,6 @@ curl 'https://icon.jhu.kr/api/v1/icons/home.svg?style=line&size=32&stroke=2'
 
 ## License
 
-무료 아이콘과 이 저장소의 자료는 [MIT](LICENSE)로 제공합니다. 복사본이나 주요 부분을 배포할 때 저작권과 허가문을 포함해 주세요. 사이트에 [jhu.icon](https://icon.jhu.kr/) 링크를 표시하는 것은 선택입니다. 유료 팩의 미리보기는 무료 라이선스에 포함되지 않습니다.
+무료 아이콘과 이 저장소의 자료는 [MIT](LICENSE)로 제공합니다. 복사본이나 주요 부분을 배포할 때 저작권과 허가문을 포함해 주세요. 사이트에 [jhu.icon](https://icon.jhu.kr/) 링크를 표시하는 것은 선택입니다. 올인원 전용 움직이는 아이콘 400종은 이 저장소에 없고 무료 라이선스에 포함되지 않습니다.
 
-The free icons and files here are MIT licensed. Keep the copyright and permission notice with copies or substantial portions. A visible credit link is optional. Premium previews are excluded.
+The free icons and files here are MIT licensed. Keep the copyright and permission notice with copies or substantial portions. A visible credit link is optional. The 400 animations exclusive to the All-in-One bundle are not in this repository and are not covered by this license.
