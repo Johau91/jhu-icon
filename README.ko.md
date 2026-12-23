@@ -12,6 +12,8 @@
 [![아이콘 수](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ficon.jhu.kr%2Fapi%2Fv1%2Ficons%3Flimit%3D1&query=%24.total&label=icons&color=1763f0)](https://icon.jhu.kr/)
 [![MIT 라이선스](https://img.shields.io/github/license/Johau91/jhu-icon?color=1763f0)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
+
 [English](README.md) · **한국어**
 
 한글과 영어로 찾는 무료 아이콘 5,000종이에요. 선형과 채움형을 합쳐 SVG 10,000개를 내려받거나 API로 바로 불러올 수 있어요.
