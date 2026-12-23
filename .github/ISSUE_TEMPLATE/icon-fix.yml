@@ -1,0 +1,25 @@
+name: 아이콘 수정 제안 · Icon fix
+description: 모양이 어색하거나 잘못 보이는 아이콘을 알려 주세요. Report an icon that looks wrong.
+labels: [bug]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 아이콘 이름 · Icon name
+      placeholder: "home"
+    validations:
+      required: true
+  - type: dropdown
+    id: style
+    attributes:
+      label: 스타일 · Style
+      options: ["선형 · Line", "채움형 · Filled", "둘 다 · Both"]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 무엇이 이상한가요? · What looks wrong?
+      description: 크기, 배경색, 화면 사진을 함께 주시면 빨리 찾을 수 있어요. Size, background and a screenshot help.
+    validations:
+      required: true

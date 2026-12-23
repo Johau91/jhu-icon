@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_icons.py
+      - name: Build the ZIP
+        run: |
+          name="jhu-icon-${TAG#v}"
+          git archive --format=zip --prefix="$name/" -o "$name.zip" HEAD line filled LICENSE README.md README.ko.md CHANGELOG.md
+          sha256sum "$name.zip" > SHA256SUMS
+          awk -v v="${TAG#v}" '/^## /{on=index($0,"["v"]")>0;next} on' CHANGELOG.md > notes.md
+          test -s notes.md
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: "jhu-icon-*.zip"
+      - run: gh release create "$TAG" jhu-icon-*.zip SHA256SUMS --verify-tag --title "jhu.icon ${TAG#v}" --notes-file notes.md

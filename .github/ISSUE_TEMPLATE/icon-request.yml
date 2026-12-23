@@ -1,0 +1,30 @@
+name: 새 아이콘 요청 · Icon request
+description: 필요한 아이콘을 알려 주세요. Tell us which icon is missing.
+labels: [enhancement]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 어떤 아이콘인가요? · Which icon?
+      placeholder: "예: 우체통 · e.g. mailbox"
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: 어디에 쓰나요? · Where will you use it?
+      description: 버튼, 메뉴, 지도처럼 쓰는 곳을 알면 더 알맞게 그릴 수 있어요. The place it appears helps us draw it well.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 참고 그림이나 링크 · Reference
+      description: 다른 아이콘 세트를 그대로 옮겨 그리지는 않아요. We do not copy icons from other sets.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: 확인 · Checklist
+      options:
+        - label: icon.jhu.kr에서 먼저 찾아봤어요. I searched icon.jhu.kr first.
+          required: true

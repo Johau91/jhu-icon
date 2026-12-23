@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 아이콘 먼저 찾아보기 · Search the icons first
+    url: https://icon.jhu.kr/
+    about: 한글이나 영어로 검색해 보세요. Search in Korean or English.
+  - name: 보안 문제 비공개 신고 · Report a security problem privately
+    url: https://github.com/Johau91/jhu-icon/security/advisories/new
+    about: 공개 문의로 올리지 말고 여기로 알려 주세요. Please do not open a public issue.
