@@ -13,6 +13,7 @@
 [![MIT license](https://img.shields.io/github/license/Johau91/jhu-icon?color=1763f0)](LICENSE)
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
+[![jhu.icon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
 
 **English** · [한국어](README.ko.md)
 
