@@ -2,6 +2,10 @@
 
 [![jhu.icon 무료 SVG 아이콘 2,551종 · 2,551 free SVG icons](images/hero.png)](https://icon.jhu.kr/)
 
+**홍보 영상 · Promo video**
+
+https://github.com/user-attachments/assets/b9bdecd5-a14d-4c40-ba96-df5c582a6146
+
 한글과 영어로 검색하는 무료 아이콘 2,551종입니다. 선형과 채움형을 합쳐 SVG 5,102개를 제공합니다.
 
 Search 2,551 free icons in Korean or English. Use 5,102 SVGs in line and filled styles, or call the public API and read-only MCP server.
