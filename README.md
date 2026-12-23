@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/banner-en-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-en-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-en-dark.svg">
-  <img src="images/banner-en-light.svg" alt="jhu.icon: 2,551 free SVG icons in line and filled styles" width="100%">
+  <img src="images/banner-en-light.svg" alt="jhu.icon: 5,000 free SVG icons in line and filled styles" width="100%">
 </picture>
 </a>
 
@@ -14,7 +14,7 @@
 
 **English** · [한국어](README.ko.md)
 
-2,551 free icons, each in line and filled styles. That makes 5,102 SVG files you can search in English or Korean, download, or load from a public API.
+5,000 free icons, each in line and filled styles. That makes 10,000 SVG files you can search in English or Korean, download, or load from a public API.
 
 **[Browse icons](https://icon.jhu.kr/en/)** · [Download](https://github.com/Johau91/jhu-icon/releases/latest) · [Animated icons](https://icon.jhu.kr/en/animated-icons/) · [API](https://icon.jhu.kr/en/icon-api/) · [Connect your AI](https://icon.jhu.kr/en/icon-api/#mcp)
 
@@ -37,29 +37,29 @@
 
 | Folder | Contents |
 | --- | --- |
-| [`line/`](line) | 2,551 line icons, 1.75 stroke |
-| [`filled/`](filled) | 2,551 filled icons |
+| [`line/`](line) | 5,000 line icons, 1.75 stroke |
+| [`filled/`](filled) | 5,000 filled icons |
 
 Every icon is 24 × 24 and uses `currentColor`, so it follows your text color. File names match across both folders, so you can switch style without changing the name.
 
-## 63 categories
+## 112 categories
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/categories-en-dark.webp">
-  <img src="images/categories-en-light.webp" alt="A sample of icons from all 63 categories" width="100%">
+  <img src="images/categories-en-light.webp" alt="A sample of icons from all 112 categories" width="100%">
 </picture>
 
 <details>
-<summary>See all 2,551 line icons</summary>
+<summary>See all 5,000 line icons</summary>
 
-![All 2,551 line icons](images/all-line.png)
+![All 5,000 line icons](images/all-line.png)
 
 </details>
 
 <details>
-<summary>See all 2,551 filled icons</summary>
+<summary>See all 5,000 filled icons</summary>
 
-![All 2,551 filled icons](images/all-filled.png)
+![All 5,000 filled icons](images/all-filled.png)
 
 </details>
 
@@ -99,7 +99,7 @@ Then ask: “Find a shopping cart icon in jhu.icon and give me a 32px line SVG.�
 
 ## Watch it move
 
-https://github.com/user-attachments/assets/b9bdecd5-a14d-4c40-ba96-df5c582a6146
+https://github.com/user-attachments/assets/f49d2c4d-0f07-46c8-abb6-be14bfa61715
 
 ## Checked files
 
@@ -117,4 +117,4 @@ The free icons and files here use the [MIT license](LICENSE), including for comm
 
 The 400 animations exclusive to the All-in-One bundle are not in this repository and are not covered by this license.
 
-<a href="https://icon.jhu.kr/en/"><img src="images/number.webp" alt="The number 2,551 drawn with all 2,551 icons" width="100%"></a>
+<a href="https://icon.jhu.kr/en/"><img src="images/number.webp" alt="The number 5,000 drawn with all 5,000 icons" width="100%"></a>

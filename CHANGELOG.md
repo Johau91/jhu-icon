@@ -4,6 +4,18 @@ Versions follow [Semantic Versioning](https://semver.org/). A renamed or removed
 
 이름이 바뀌거나 빠진 아이콘이 있으면 첫 번째 숫자, 새 아이콘이 생기면 두 번째 숫자, 모양만 다듬으면 세 번째 숫자가 올라가요.
 
+## [1.1.0] - 2026-12-23
+
+The library almost doubles: 5,000 icons, each in line and filled styles, 10,000 SVG files in total.
+
+아이콘이 거의 두 배가 되었어요. 5,000종을 선형과 채움형으로 담아 SVG가 모두 10,000개예요.
+
+- Added 2,449 icons in 49 new categories, all free under the MIT license. 새 분류 49개에 아이콘 2,449종을 추가했어요. 모두 MIT 라이선스로 무료예요.
+- **Work and tech · 일과 기술**: UI components, AI, cloud, code, networks, charts, business, marketing, law
+- **Everyday life · 일상**: Korean and world food, desserts, drinks, clothing, furniture, bathroom, smart home, DIY
+- **People and places · 사람과 장소**: people, hands, faces, clinic, fitness, sports, vehicles, road signs, wildlife, Korea
+- Existing icons keep the same names and shapes. 기존 아이콘의 이름과 모양은 그대로예요.
+
 ## [1.0.0] - 2026-12-23
 
 First versioned release: 2,551 icons, each in line and filled styles, 5,102 SVG files in total.
@@ -27,4 +39,5 @@ First versioned release: 2,551 icons, each in line and filled styles, 5,102 SVG 
 - Added 500 icons in 10 categories: café, laundry, photography, automotive, beauty, farming, rail, parenting, cinema and dentistry. 카페, 세탁, 사진, 자동차, 뷰티, 농업, 철도, 육아, 영화, 치과 아이콘 500종을 추가했어요.
 - Added 9 UI action icons such as new file, new folder and zoom. 새 파일, 새 폴더, 확대 같은 화면 동작 아이콘 9종을 추가했어요.
 
+[1.1.0]: https://github.com/Johau91/jhu-icon/releases/tag/v1.1.0
 [1.0.0]: https://github.com/Johau91/jhu-icon/releases/tag/v1.0.0
