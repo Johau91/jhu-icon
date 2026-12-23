@@ -1,4 +1,4 @@
-<a href="https://icon.jhu.kr/">
+<a href="https://icon.jhu.kr/en/">
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/banner-en-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-en-light-still.svg">
