@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/banner-ko-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-ko-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-ko-dark.svg">
-  <img src="images/banner-ko-light.svg" alt="jhu.icon: 한글로 찾는 무료 SVG 아이콘 5,000종" width="100%">
+  <img src="images/banner-ko-light.svg" alt="jhu.icon: 한글로 찾는 무료 SVG 아이콘 10,000종" width="100%">
 </picture>
 </a>
 
@@ -14,7 +14,7 @@
 
 [English](README.md) · **한국어**
 
-한글과 영어로 찾는 무료 아이콘 5,000종이에요. 선형과 채움형을 합쳐 SVG 10,000개를 내려받거나 API로 바로 불러올 수 있어요.
+한글과 영어로 찾는 무료 아이콘 10,000종이에요. 선형과 채움형을 합쳐 SVG 20,000개를 내려받거나 API로 바로 불러올 수 있어요.
 
 **[아이콘 찾기](https://icon.jhu.kr/)** · [내려받기](https://github.com/Johau91/jhu-icon/releases/latest) · [움직이는 아이콘](https://icon.jhu.kr/animated-icons/) · [API](https://icon.jhu.kr/icon-api/) · [AI에 연결하기](https://icon.jhu.kr/icon-api/#mcp)
 
@@ -37,29 +37,29 @@
 
 | 폴더 | 내용 |
 | --- | --- |
-| [`line/`](line) | 선형 SVG 5,000개, 선 두께 1.75 |
-| [`filled/`](filled) | 채움형 SVG 5,000개 |
+| [`line/`](line) | 선형 SVG 10,000개, 선 두께 1.75 |
+| [`filled/`](filled) | 채움형 SVG 10,000개 |
 
 모두 24 × 24 크기이고 `currentColor`를 써서 글자색을 그대로 따라가요. 두 폴더의 파일 이름이 같아서 이름을 바꾸지 않고 스타일만 바꿀 수 있어요.
 
-## 112개 분류
+## 241개 분류
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/categories-ko-dark.webp">
-  <img src="images/categories-ko-light.webp" alt="112개 분류에서 고른 아이콘 미리보기" width="100%">
+  <img src="images/categories-ko-light.webp" alt="주제별로 모은 241개 분류 아이콘 미리보기" width="100%">
 </picture>
 
 <details>
-<summary>선형 5,000종 모두 보기</summary>
+<summary>선형 10,000종 모두 보기</summary>
 
-![선형 아이콘 5,000종](images/all-line.png)
+![선형 아이콘 10,000종](images/all-line.png)
 
 </details>
 
 <details>
-<summary>채움형 5,000종 모두 보기</summary>
+<summary>채움형 10,000종 모두 보기</summary>
 
-![채움형 아이콘 5,000종](images/all-filled.png)
+![채움형 아이콘 10,000종](images/all-filled.png)
 
 </details>
 
@@ -117,4 +117,4 @@ https://github.com/user-attachments/assets/f49d2c4d-0f07-46c8-abb6-be14bfa61715
 
 올인원 전용 움직이는 아이콘 400종은 이 저장소에 없고 이 라이선스에 포함되지 않아요.
 
-<a href="https://icon.jhu.kr/"><img src="images/number.webp" alt="아이콘 5,000개로 그린 숫자 5,000" width="100%"></a>
+<a href="https://icon.jhu.kr/"><img src="images/number.webp" alt="아이콘 10,000개로 그린 숫자 10,000" width="100%"></a>

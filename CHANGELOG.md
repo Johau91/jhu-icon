@@ -4,6 +4,20 @@ Versions follow [Semantic Versioning](https://semver.org/). A renamed or removed
 
 이름이 바뀌거나 빠진 아이콘이 있으면 첫 번째 숫자, 새 아이콘이 생기면 두 번째 숫자, 모양만 다듬으면 세 번째 숫자가 올라가요.
 
+## [1.2.0] - 2026-12-24
+
+The library doubles again: 10,000 icons, each in line and filled styles, 20,000 SVG files in total.
+
+아이콘이 다시 두 배가 되었어요. 10,000종을 선형과 채움형으로 담아 SVG가 모두 20,000개예요.
+
+- Added 5,000 icons in 129 new categories, all free under the MIT license. 새 분류 129개에 아이콘 5,000종을 추가했어요. 모두 MIT 라이선스로 무료예요.
+- **Product and code · 제품과 개발**: user, message, order and device status badges, map pins, file types, tables, deployment, AI, security
+- **Work and money · 업무와 금융**: projects, meetings, hiring, support, banking, payments, tax, insurance
+- **Everyday life · 일상**: more food and drinks, tableware, appliances, storage, shoes, bags, jewelry, sewing
+- **Nature and places · 자연과 장소**: birds, insects, sea life, dinosaurs, plants, airports, hotels, world and Korean landmarks
+- **Culture and play · 문화와 놀이**: world instruments, dance, museums, board games, fantasy, fairy tales, weddings
+- Existing icons keep the same names and shapes. 기존 아이콘의 이름과 모양은 그대로예요.
+
 ## [1.1.0] - 2026-12-23
 
 The library almost doubles: 5,000 icons, each in line and filled styles, 10,000 SVG files in total.
