@@ -12,6 +12,8 @@
 [![Number of icons](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ficon.jhu.kr%2Fapi%2Fv1%2Ficons%3Flimit%3D1&query=%24.total&label=icons&color=1763f0)](https://icon.jhu.kr/)
 [![MIT license](https://img.shields.io/github/license/Johau91/jhu-icon?color=1763f0)](LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
+
 **English** · [한국어](README.ko.md)
 
 10,000 free icons, each in line and filled styles. That makes 20,000 SVG files you can search in English or Korean, download, or load from a public API.
