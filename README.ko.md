@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/banner-ko-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-ko-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-ko-dark.svg">
-  <img src="images/banner-ko-light.svg" alt="jhu.icon: 한글로 찾는 무료 SVG 아이콘 10,000종" width="100%">
+  <img src="images/banner-ko-light.svg" alt="Jhuicon: 한글로 찾는 무료 SVG 아이콘 10,000종" width="100%">
 </picture>
 </a>
 
@@ -13,11 +13,11 @@
 [![MIT 라이선스](https://img.shields.io/github/license/Johau91/jhu-icon?color=1763f0)](LICENSE)
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
-[![jhu.icon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
+[![Jhuicon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
 
 [English](README.md) · **한국어**
 
-한글과 영어로 찾는 무료 아이콘 10,000종이에요. 선형과 채움형을 합쳐 SVG 20,000개를 내려받거나 API로 바로 불러올 수 있어요.
+**Jhuicon**(구 jhu.icon)은 한글과 영어로 찾는 무료 아이콘 10,000종이에요. 선형과 채움형을 합쳐 SVG 20,000개를 내려받거나 API로 바로 불러올 수 있어요.
 
 **[아이콘 찾기](https://icon.jhu.kr/)** · [내려받기](https://github.com/Johau91/jhu-icon/releases/latest) · [움직이는 아이콘](https://icon.jhu.kr/animated-icons/) · [API](https://icon.jhu.kr/icon-api/) · [AI에 연결하기](https://icon.jhu.kr/icon-api/#mcp)
 
@@ -93,7 +93,7 @@ curl 'https://icon.jhu.kr/api/v1/icons/home.svg?style=line&size=32&stroke=2'
 }
 ```
 
-연결한 뒤 이렇게 말해 보세요. “jhu.icon에서 장바구니 아이콘을 찾아 32px 선형 SVG로 가져와 줘.”
+연결한 뒤 이렇게 말해 보세요. “Jhuicon에서 장바구니 아이콘을 찾아 32px 선형 SVG로 가져와 줘.”
 
 | 도구 | 하는 일 | 예시 |
 | --- | --- | --- |

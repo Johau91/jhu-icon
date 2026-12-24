@@ -3,7 +3,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/banner-en-dark-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-en-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-en-dark.svg">
-  <img src="images/banner-en-light.svg" alt="jhu.icon: 10,000 free SVG icons in line and filled styles" width="100%">
+  <img src="images/banner-en-light.svg" alt="Jhuicon: 10,000 free SVG icons in line and filled styles" width="100%">
 </picture>
 </a>
 
@@ -13,11 +13,11 @@
 [![MIT license](https://img.shields.io/github/license/Johau91/jhu-icon?color=1763f0)](LICENSE)
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
-[![jhu.icon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
+[![Jhuicon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
 
 **English** · [한국어](README.ko.md)
 
-10,000 free icons, each in line and filled styles. That makes 20,000 SVG files you can search in English or Korean, download, or load from a public API.
+**Jhuicon** (formerly jhu.icon) has 10,000 free icons, each in line and filled styles. That makes 20,000 SVG files you can search in English or Korean, download, or load from a public API.
 
 **[Browse icons](https://icon.jhu.kr/en/)** · [Download](https://github.com/Johau91/jhu-icon/releases/latest) · [Animated icons](https://icon.jhu.kr/en/animated-icons/) · [API](https://icon.jhu.kr/en/icon-api/) · [Connect your AI](https://icon.jhu.kr/en/icon-api/#mcp)
 
@@ -93,7 +93,7 @@ Add `https://icon.jhu.kr/mcp` as a **Streamable HTTP** server in any app that su
 }
 ```
 
-Then ask: “Find a shopping cart icon in jhu.icon and give me a 32px line SVG.”
+Then ask: “Find a shopping cart icon in Jhuicon and give me a 32px line SVG.”
 
 | Tool | What it does | Example |
 | --- | --- | --- |
