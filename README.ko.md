@@ -121,3 +121,9 @@ https://github.com/user-attachments/assets/f49d2c4d-0f07-46c8-abb6-be14bfa61715
 올인원 전용 움직이는 아이콘 400종은 이 저장소에 없고 이 라이선스에 포함되지 않아요.
 
 <a href="https://icon.jhu.kr/"><img src="images/number.webp" alt="아이콘 10,000개로 그린 숫자 10,000" width="100%"></a>
+
+## 개발자 연동
+
+**하나의 아이콘 이름, 두 가지 스타일. AI 코딩부터 실제 제품까지.**
+
+[개발자 연동 프리뷰](integrations/README.md)에서 동일한 MIT SVG로 React·Vue 컴포넌트와 오프라인 Figma 플러그인을 빌드할 수 있어요. 개발 버전이며 아직 npm이나 Figma Community에 공개된 제품은 아니에요.
