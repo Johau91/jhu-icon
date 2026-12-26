@@ -14,6 +14,8 @@
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-johau91-jhu-icon-040f7e29/badge.svg)](https://www.tensorblock.co/mcp/servers/github-johau91-jhu-icon-040f7e29)
 [![jhuicon MCP connector](https://glama.ai/mcp/connectors/kr.jhu/icon/badges/score.svg)](https://glama.ai/mcp/connectors/kr.jhu/icon)
+[![Listed on MCP Collection](https://mcpcollection.com/badge/jhuicon.svg)](https://mcpcollection.com/server/jhuicon)
+[![jhuicon MCP status](https://mcp.aianytime.net/badge/jhu-icon.svg)](https://mcp.aianytime.net/s/jhu-icon/)
 
 **English** · [한국어](README.ko.md)
 
