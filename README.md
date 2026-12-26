@@ -121,3 +121,9 @@ The free icons and files here use the [MIT license](LICENSE), including for comm
 The 400 animations exclusive to the All-in-One bundle are not in this repository and are not covered by this license.
 
 <a href="https://icon.jhu.kr/en/"><img src="images/number.webp" alt="The number 10,000 drawn with all 10,000 icons" width="100%"></a>
+
+## Developer integrations
+
+**One icon name. Two styles. From prompt to production.**
+
+Use jhuicon in AI coding workflows and product design. The [developer integrations preview](integrations/README.md) builds local React and Vue components and an offline Figma plugin from the same MIT SVGs. These are development builds, not published packages or a Figma Community listing.
