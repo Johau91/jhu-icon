@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;padding:14px;font:13px system-ui,sans-serif;color:var(--figma-color-text,#222);background:var(--figma-color-bg,#fff)}
+h1{font-size:19px;letter-spacing:-.04em;margin:0 0 5px}p{margin:4px 0 12px;color:var(--figma-color-text-secondary,#666)}
+input,select,button{font:inherit;color:inherit;background:var(--figma-color-bg,#fff);border:1px solid var(--figma-color-border,#ddd);border-radius:7px;padding:8px}
+.controls{display:flex;gap:6px}input{flex:1;min-width:0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.icon{display:flex;align-items:center;flex-direction:column;gap:7px;min-width:0;cursor:pointer}.icon:hover{background:var(--figma-color-bg-hover,#eef3ff)}.icon svg{width:24px;height:24px}.icon span{font-size:10px;overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}
+footer{display:flex;gap:8px;align-items:center;justify-content:space-between}button:disabled{opacity:.5}
+</style></head><body><h1>jhuicon</h1><p>Free MIT icons · Insert editable vectors</p>
+<div class="controls"><input id="q" placeholder="Search icon names" aria-label="Search icon names"><select id="style" aria-label="Style"><option>line</option><option>filled</option></select></div>
+<p id="count" aria-live="polite"></p><div class="grid" id="grid"></div><footer><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></footer>
+<script>
+const catalog=/*__CATALOG__*/;
+const q=document.querySelector("#q"),style=document.querySelector("#style"),grid=document.querySelector("#grid");
+const prev=document.querySelector("#prev"),next=document.querySelector("#next"),pageText=document.querySelector("#page"),count=document.querySelector("#count");
+let page=0; const pageSize=30;
+function render(){
+ const terms=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ const matches=catalog.filter(row=>terms.every(t=>row[0].includes(t)));
+ const pages=Math.max(1,Math.ceil(matches.length/pageSize)); page=Math.min(page,pages-1);
+ count.textContent=matches.length.toLocaleString()+" icons";
+ grid.replaceChildren();
+ for(const row of matches.slice(page*pageSize,(page+1)*pageSize)){
+  const btn=document.createElement("button");btn.className="icon";btn.title=row[0];btn.setAttribute("aria-label","Insert "+row[0]);
+  const svg=row[style.value==="filled"?2:1];
+  btn.insertAdjacentHTML("beforeend",svg);
+  const label=document.createElement("span");label.textContent=row[0];btn.append(label);
+  btn.onclick=()=>parent.postMessage({pluginMessage:{type:"insert",name:row[0],style:style.value,svg}},"*");
+  grid.append(btn);
+ }
+ pageText.textContent=(page+1)+" / "+pages;prev.disabled=page===0;next.disabled=page>=pages-1;
+}
+q.oninput=()=>{page=0;render()};style.onchange=render;prev.onclick=()=>{page--;render()};next.onclick=()=>{page++;render()};render();
+</script></body></html>
